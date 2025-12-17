@@ -1,0 +1,7 @@
+{
+  "name": "fragancia-cautiva",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular-standalone"
+}
